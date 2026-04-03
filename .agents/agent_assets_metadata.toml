@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "DXIlKYXeI0SCzJ2BLtm4N"
+uri = "file://attached_assets/Alchegrid_logo_1772115867830.png"
+type = "image"
+title = "Alchegrid Logo"
+
+[[outputs]]
+id = "k1DSQD1HbDmtiklmwoWLk"
+uri = "file://attached_assets/Elemental_Redeem_Codes_Hints_300_1772033593962.pdf"
+type = "pdf"
+title = "Alchegrid Redeem Codes — 300 Hint Codes"

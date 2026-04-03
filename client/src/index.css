@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --font-sans: 'DM Sans', sans-serif;
+    --font-mono: 'Space Mono', monospace;
+
+    --background: 220 15% 95%;
+    --foreground: 220 20% 12%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 12%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 12%;
+    
+    --primary: 25 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 210 100% 61%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --muted: 220 12% 92%;
+    --muted-foreground: 220 10% 45%;
+    
+    --accent: 220 12% 92%;
+    --accent-foreground: 220 20% 12%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 12% 88%;
+    --input: 220 12% 88%;
+    --ring: 25 100% 50%;
+
+    --radius: 0.75rem;
+
+    --zone-border: 220 15% 25%;
+    
+    --cell-empty: 0 0% 100%;
+    --cell-hinted: 142 70% 95%;
+    --cell-hinted-border: 142 70% 40%;
+    
+    --cell-conflict: 0 84% 96%;
+    --cell-conflict-border: 0 84% 60%;
+
+    --el-fire: 15 90% 60%;
+    --el-water: 210 90% 60%;
+    --el-earth: 140 60% 50%;
+    --el-air: 190 20% 70%;
+  }
+
+  .dark {
+    --background: 222 25% 8%;
+    --foreground: 210 20% 95%;
+    
+    --card: 222 22% 11%;
+    --card-foreground: 210 20% 95%;
+    
+    --popover: 222 22% 11%;
+    --popover-foreground: 210 20% 95%;
+    
+    --primary: 25 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 210 100% 61%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --muted: 222 18% 16%;
+    --muted-foreground: 220 12% 60%;
+    
+    --accent: 222 18% 16%;
+    --accent-foreground: 210 20% 95%;
+    
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 222 18% 18%;
+    --input: 222 18% 18%;
+    --ring: 25 100% 50%;
+    
+    --zone-border: 0 0% 80%;
+    
+    --cell-empty: 222 20% 14%;
+    --cell-hinted: 142 50% 15%;
+    --cell-hinted-border: 142 50% 40%;
+    
+    --cell-conflict: 0 50% 20%;
+    --cell-conflict-border: 0 60% 50%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-primary/20;
+    font-family: var(--font-sans);
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply tracking-tight;
+  }
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer utilities {
+  .game-shadow {
+    box-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.05), 0 0 3px 0 rgba(0,0,0,0.02);
+  }
+  .cell-shadow {
+    box-shadow: 0 2px 8px -2px rgba(0, 0, 0, 0.05);
+  }
+  .cell-shadow-hover {
+    box-shadow: 0 4px 12px -2px rgba(0, 0, 0, 0.08);
+  }
+}
